@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "IBM Plex Mono", monospace;
+  background: #ffffff;
+  color: #111;
+  line-height: 1.2;
+}
+
+/* subtle texture so it’s not plain white */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 20% 10%, rgba(0,0,0,0.04), transparent 30%),
+              radial-gradient(circle at 80% 60%, rgba(0,0,0,0.03), transparent 40%);
+  pointer-events: none;
+}
+
+/* TEXT */
+h1 {
+  font-size: 64px;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  text-transform: lowercase;
+  filter: blur(0.2px);
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* PAGE */
+.page {
+  padding: 90px 30px;
+}
+
+/* BANNER (make it feel off) */
+.banner-ad {
+  position: sticky;
+  top: 0;
+  background: #111;
+  color: #fff;
+  padding: 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* POPUPS (key visual element) */
+.popup {
+  position: fixed;
+  background: white;
+  border: 1px solid #111;
+  padding: 16px;
+  width: 250px;
+  font-size: 12px;
+
+  /* your style */
+  border-radius: 20px;
+  box-shadow: 10px 10px 0 rgba(0,0,0,0.08);
+
+  transform: rotate(1deg);
+}
+
+.popup2 {
+  transform: rotate(-2deg);
+}
+
+.popup3 {
+  transform: rotate(2deg);
+}
+
+.popup h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* BUTTONS — make them soft + weird */
+button,
+.btn {
+  border: 1px solid #111;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* hover = slight distortion */
+button:hover,
+.btn:hover {
+  background: #111;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* hidden / dark pattern buttons */
+.hidden-btn {
+  opacity: 0.25;
+}
+
+.fade {
+  opacity: 0.15;
+}
+
+.faded-text,
+.plain,
+.low-contrast,
+.tiny-outline {
+  opacity: 0.3;
+}
+
+/* ETHICAL VS DARK BUTTONS */
+.e1, .e2, .e3, .e4, .e5, .e6, .e7 {
+  border: 1px solid #111;
+  background: transparent;
+  color: #111;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+/* PRESSURE BUTTONS → keep but neutralize color */
+.pressure-btn {
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 11px;
+  border: 1px solid #111;
+  background: transparent;
+}
+
+/* remove bright colors → makes it your style */
+.red,
+.blue,
+.orange,
+.beige,
+.pink {
+  background: transparent;
+  color: #111;
+}
+
+/* LAYOUT */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.pressure-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* small softness */
+.section {
+  margin-bottom: 20px;
+}
+
+/* tiny imperfection (feels designed not template) */
+.popup:nth-child(odd) {
+  filter: blur(0.2px);
+}
+
+/* button fix */
+
+button,
+.btn {
+  font-family: "IBM Plex Mono", monospace;
+  color: #111;
+}
+
+/* dark pattern buttons */
+.hidden-btn {
+  opacity: 0.18;
+}
+
+.fade {
+  opacity: 0.07;
+}
+
+.faded-text {
+  opacity: 0.12;
+}
+
+.plain {
+  opacity: 0.18;
+}
+
+.low-contrast {
+  opacity: 0.1;
+  color: #bbb;
+  border-color: #ddd;
+}
+
+.tiny-outline {
+  opacity: 0.12;
+  color: #aaa;
+  border-color: #ccc;
+}
+
+.hidden-btn:hover {
+  opacity: 0.04;
+  background: transparent;
+  color: #aaa;
+  transform: none;
+}
+
+/* clear / ethical buttons */
+.ethical-row .btn {
+  opacity: 1;
+}
+
+.e1,
+.e3,
+.e4,
+.e6 {
+  background: #111;
+  color: white;
+  border: 1px solid #111;
+}
+
+.e2,
+.e5,
+.e7 {
+  background: white;
+  color: #111;
+  border: 1px solid #111;
+  opacity: 0.75;
+}
+
+.ethical-row .btn:hover {
+  background: #111;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.popup1 {
+  top: 80px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.popup2 {
+  top: 260px;
+  left: 40px;
+  z-index: 1000;
+}
+
+.popup3 {
+  bottom: 30px;
+  right: 80px;
+  z-index: 1000;
+}
